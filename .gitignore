@@ -1,0 +1,19 @@
+# dependencies
+node_modules
+
+# Next.js build output
+.next
+out
+tsconfig.tsbuildinfo
+
+# env & local config — never commit secrets
+.env*
+.vercel
+
+# logs / OS
+*.log
+.DS_Store
+Thumbs.db
+
+# unused backup of the previous avatar
+public/models/mishkath.old.glb
